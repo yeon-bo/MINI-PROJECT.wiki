@@ -1,0 +1,1 @@
+[작업일지(notion)](https://www.notion.so/MINI-PROJECT-f249e70dabe94d26b0e17998bbbabcf5)
